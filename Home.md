@@ -1,3 +1,3 @@
 Welcome to the SmartMirror wiki!
 
-![](http://imgur.com/a/3ZThf)
+![](https://i.imgur.com/a4UtYoI.jpg)
